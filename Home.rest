@@ -1,3 +1,4 @@
 
--[ ] test  
--[ ] test
+ unchecked # [checkbox:unchecked]
+ checked # [checkbox:checked]
+ checked # [checkbox:checked]
