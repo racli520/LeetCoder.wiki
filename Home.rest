@@ -1,6 +1,11 @@
+### Solar System Exploration, 1950s – 1960s
 
-# [checkbox:unchecked]
-[-] # '[-]'
-[o] # '[o]'
-[O] # '[O]'
-.
+- [ ] Mercury
+- [x] Venus
+- [x] Earth (Orbit/Moon)
+- [x] Mars
+- [ ] Jupiter
+- [ ] Saturn
+- [ ] Uranus
+- [ ] Neptune
+- [ ] Comet Haley
