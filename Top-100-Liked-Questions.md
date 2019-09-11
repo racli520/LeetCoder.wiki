@@ -1,16 +1,5 @@
 ### Top 100 Liked Questions
 
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
-- [ ] Saturn
-- [ ] Uranus
-- [ ] Neptune
-- [ ] Comet Haley
-
-
 - [ ] 10	Regular Expression Matching    		25.6%	Hard	
 - [ ] 32	Longest Valid Parentheses    		26.3%	Hard	
 - [ ] 4 	Median of Two Sorted Arrays    		27.2%	Hard	
