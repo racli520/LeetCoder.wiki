@@ -10,7 +10,7 @@
 - [ ] 85	Maximal Rectangle    		34.5%	Hard	
 - [ ] 23	Merge k Sorted Lists    		36.0%	Hard	
 - [ ] 295	Find Median from Data Stream    		38.4%	Hard	
-- [ ] 239	Sliding Window Maximum    		39.2%	Hard	
+**- [x] 239	Sliding Window Maximum    		39.2%	Hard	**
 - [ ] 72	Edit Distance    		39.3%	Hard	
 - [ ] 301	Remove Invalid Parentheses    		40.2%	Hard	
 - [ ] 297	Serialize and Deserialize Binary Tree    		42.5%	Hard	
